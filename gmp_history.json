@@ -3829,18 +3829,42 @@
     {
       "timestamp": "2026-11-30 04:50",
       "gmp": 1.0
+    },
+    {
+      "timestamp": "2026-11-30 21:44",
+      "gmp": 3.0
     }
   ],
   "Matangi Rubber": [
     {
       "timestamp": "2026-11-29 13:29",
       "gmp": 30.0
+    },
+    {
+      "timestamp": "2026-11-30 21:44",
+      "gmp": 28.0
     }
   ],
   "A J Packaging": [
     {
       "timestamp": "2026-11-29 13:29",
       "gmp": 24.0
+    },
+    {
+      "timestamp": "2026-11-30 21:44",
+      "gmp": 26.0
+    }
+  ],
+  "Monomark Engineering": [
+    {
+      "timestamp": "2026-11-30 21:44",
+      "gmp": 17.0
+    }
+  ],
+  "Swara Baby Products": [
+    {
+      "timestamp": "2026-11-30 21:44",
+      "gmp": 1.5
     }
   ]
 }
