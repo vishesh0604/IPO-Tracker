@@ -3875,6 +3875,10 @@
     {
       "timestamp": "2026-12-01 12:48",
       "gmp": 17.5
+    },
+    {
+      "timestamp": "2026-12-02 10:30",
+      "gmp": 15.0
     }
   ],
   "Swara Baby Products": [
@@ -3885,18 +3889,32 @@
     {
       "timestamp": "2026-12-01 12:48",
       "gmp": 2.0
+    },
+    {
+      "timestamp": "2026-12-02 10:30",
+      "gmp": 1.0
     }
   ],
   "Encube Ethicals": [
     {
       "timestamp": "2026-12-01 12:48",
       "gmp": 165.0
+    },
+    {
+      "timestamp": "2026-12-02 10:30",
+      "gmp": 181.0
     }
   ],
   "Vishwas Refoils Consumer": [
     {
       "timestamp": "2026-12-01 12:48",
       "gmp": 3.0
+    }
+  ],
+  "Integris Medtech": [
+    {
+      "timestamp": "2026-12-02 10:30",
+      "gmp": 22.0
     }
   ]
 }

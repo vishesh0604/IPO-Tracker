@@ -528,19 +528,19 @@
     "gmp": 17.0
   },
   "Mahanadi Coalfields": {
-    "timestamp": "2026-12-01 12:48",
+    "timestamp": "2026-12-02 10:30",
     "gmp": 0.7
   },
   "Watrana Rentals": {
-    "timestamp": "2026-12-01 12:48",
+    "timestamp": "2026-12-02 10:30",
     "gmp": 23.0
   },
   "Shree Siddhivinayak Greentech": {
-    "timestamp": "2026-12-01 12:48",
+    "timestamp": "2026-12-02 10:30",
     "gmp": 1.0
   },
   "Foodlink F&B Holdings": {
-    "timestamp": "2026-12-01 12:48",
+    "timestamp": "2026-12-02 10:30",
     "gmp": 1.25
   },
   "Airpro Technology": {
@@ -548,27 +548,31 @@
     "gmp": 1.5
   },
   "Matangi Rubber": {
-    "timestamp": "2026-12-01 12:48",
+    "timestamp": "2026-12-02 10:30",
     "gmp": 34.0
   },
   "A J Packaging": {
-    "timestamp": "2026-12-01 12:48",
+    "timestamp": "2026-12-02 10:30",
     "gmp": 26.0
   },
   "Monomark Engineering": {
-    "timestamp": "2026-12-01 12:48",
-    "gmp": 17.5
+    "timestamp": "2026-12-02 10:30",
+    "gmp": 15.0
   },
   "Swara Baby Products": {
-    "timestamp": "2026-12-01 12:48",
-    "gmp": 2.0
+    "timestamp": "2026-12-02 10:30",
+    "gmp": 1.0
   },
   "Encube Ethicals": {
-    "timestamp": "2026-12-01 12:48",
-    "gmp": 165.0
+    "timestamp": "2026-12-02 10:30",
+    "gmp": 181.0
   },
   "Vishwas Refoils Consumer": {
-    "timestamp": "2026-12-01 12:48",
+    "timestamp": "2026-12-02 10:30",
     "gmp": 3.0
+  },
+  "Integris Medtech": {
+    "timestamp": "2026-12-02 10:30",
+    "gmp": 22.0
   }
 }
