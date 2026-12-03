@@ -3815,6 +3815,10 @@
     {
       "timestamp": "2026-12-01 12:48",
       "gmp": 1.25
+    },
+    {
+      "timestamp": "2026-12-03 11:07",
+      "gmp": 1.0
     }
   ],
   "Airpro Technology": [
@@ -3855,6 +3859,10 @@
     {
       "timestamp": "2026-12-01 12:48",
       "gmp": 34.0
+    },
+    {
+      "timestamp": "2026-12-03 11:07",
+      "gmp": 38.0
     }
   ],
   "A J Packaging": [
@@ -3865,6 +3873,10 @@
     {
       "timestamp": "2026-11-30 21:44",
       "gmp": 26.0
+    },
+    {
+      "timestamp": "2026-12-03 11:07",
+      "gmp": 21.0
     }
   ],
   "Monomark Engineering": [
@@ -3879,6 +3891,10 @@
     {
       "timestamp": "2026-12-02 10:30",
       "gmp": 15.0
+    },
+    {
+      "timestamp": "2026-12-03 11:07",
+      "gmp": 18.0
     }
   ],
   "Swara Baby Products": [
@@ -3893,6 +3909,10 @@
     {
       "timestamp": "2026-12-02 10:30",
       "gmp": 1.0
+    },
+    {
+      "timestamp": "2026-12-03 11:07",
+      "gmp": 0.65
     }
   ],
   "Encube Ethicals": [
@@ -3903,6 +3923,10 @@
     {
       "timestamp": "2026-12-02 10:30",
       "gmp": 181.0
+    },
+    {
+      "timestamp": "2026-12-03 11:07",
+      "gmp": 186.0
     }
   ],
   "Vishwas Refoils Consumer": [
@@ -3915,6 +3939,22 @@
     {
       "timestamp": "2026-12-02 10:30",
       "gmp": 22.0
+    },
+    {
+      "timestamp": "2026-12-03 11:07",
+      "gmp": 20.0
+    }
+  ],
+  "Travelstack Tech": [
+    {
+      "timestamp": "2026-12-03 11:07",
+      "gmp": 2.0
+    }
+  ],
+  "TMC Transformers": [
+    {
+      "timestamp": "2026-12-03 11:07",
+      "gmp": 40.0
     }
   ]
 }
