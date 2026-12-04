@@ -3889,6 +3889,10 @@
     {
       "timestamp": "2026-12-04 11:51",
       "gmp": 14.0
+    },
+    {
+      "timestamp": "2026-12-04 20:53",
+      "gmp": 10.0
     }
   ],
   "Monomark Engineering": [
@@ -3947,6 +3951,10 @@
     {
       "timestamp": "2026-12-04 11:51",
       "gmp": 204.0
+    },
+    {
+      "timestamp": "2026-12-04 20:53",
+      "gmp": 225.0
     }
   ],
   "Vishwas Refoils Consumer": [
@@ -3967,12 +3975,20 @@
     {
       "timestamp": "2026-12-04 11:51",
       "gmp": 26.0
+    },
+    {
+      "timestamp": "2026-12-04 20:53",
+      "gmp": 15.0
     }
   ],
   "Travelstack Tech": [
     {
       "timestamp": "2026-12-03 11:07",
       "gmp": 2.0
+    },
+    {
+      "timestamp": "2026-12-04 20:53",
+      "gmp": 2.5
     }
   ],
   "TMC Transformers": [
@@ -3983,6 +3999,10 @@
     {
       "timestamp": "2026-12-04 11:51",
       "gmp": 35.0
+    },
+    {
+      "timestamp": "2026-12-04 20:53",
+      "gmp": 29.0
     }
   ]
 }
