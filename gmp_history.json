@@ -3913,6 +3913,10 @@
     {
       "timestamp": "2026-12-06 03:03",
       "gmp": 8.0
+    },
+    {
+      "timestamp": "2026-12-06 16:25",
+      "gmp": 10.0
     }
   ],
   "Monomark Engineering": [
@@ -3999,6 +4003,10 @@
     {
       "timestamp": "2026-12-06 03:03",
       "gmp": 228.0
+    },
+    {
+      "timestamp": "2026-12-06 16:25",
+      "gmp": 217.0
     }
   ],
   "Vishwas Refoils Consumer": [
@@ -4075,6 +4083,24 @@
     {
       "timestamp": "2026-12-05 19:17",
       "gmp": 2.0
+    }
+  ],
+  "Yogiraj Powertech": [
+    {
+      "timestamp": "2026-12-06 16:25",
+      "gmp": 8.0
+    }
+  ],
+  "Mehta Hitech Industries": [
+    {
+      "timestamp": "2026-12-06 16:25",
+      "gmp": 29.0
+    }
+  ],
+  "Milestone Gears": [
+    {
+      "timestamp": "2026-12-06 16:25",
+      "gmp": 4.0
     }
   ]
 }
