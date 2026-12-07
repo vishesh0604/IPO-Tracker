@@ -3883,6 +3883,10 @@
     {
       "timestamp": "2026-12-07 01:00",
       "gmp": 12.0
+    },
+    {
+      "timestamp": "2026-12-07 16:02",
+      "gmp": 13.0
     }
   ],
   "A J Packaging": [
@@ -3921,6 +3925,10 @@
     {
       "timestamp": "2026-12-06 16:25",
       "gmp": 10.0
+    },
+    {
+      "timestamp": "2026-12-07 16:02",
+      "gmp": 9.0
     }
   ],
   "Monomark Engineering": [
@@ -3947,6 +3955,10 @@
     {
       "timestamp": "2026-12-05 19:17",
       "gmp": 18.0
+    },
+    {
+      "timestamp": "2026-12-07 16:02",
+      "gmp": 17.0
     }
   ],
   "Swara Baby Products": [
@@ -4015,12 +4027,20 @@
     {
       "timestamp": "2026-12-07 01:00",
       "gmp": 220.0
+    },
+    {
+      "timestamp": "2026-12-07 16:02",
+      "gmp": 230.0
     }
   ],
   "Vishwas Refoils Consumer": [
     {
       "timestamp": "2026-12-01 12:48",
       "gmp": 3.0
+    },
+    {
+      "timestamp": "2026-12-07 16:02",
+      "gmp": 1.0
     }
   ],
   "Integris Medtech": [
@@ -4043,6 +4063,10 @@
     {
       "timestamp": "2026-12-05 19:17",
       "gmp": 14.0
+    },
+    {
+      "timestamp": "2026-12-07 16:02",
+      "gmp": 10.0
     }
   ],
   "Travelstack Tech": [
@@ -4079,18 +4103,30 @@
     {
       "timestamp": "2026-12-06 03:03",
       "gmp": 32.0
+    },
+    {
+      "timestamp": "2026-12-07 16:02",
+      "gmp": 29.0
     }
   ],
   "Gujarat Victory Forgings": [
     {
       "timestamp": "2026-12-05 19:17",
       "gmp": 17.0
+    },
+    {
+      "timestamp": "2026-12-07 16:02",
+      "gmp": 13.0
     }
   ],
   "Shreyas Fabtech": [
     {
       "timestamp": "2026-12-05 19:17",
       "gmp": 2.0
+    },
+    {
+      "timestamp": "2026-12-07 16:02",
+      "gmp": 3.0
     }
   ],
   "Yogiraj Powertech": [
@@ -4103,12 +4139,26 @@
     {
       "timestamp": "2026-12-06 16:25",
       "gmp": 29.0
+    },
+    {
+      "timestamp": "2026-12-07 16:02",
+      "gmp": 28.5
     }
   ],
   "Milestone Gears": [
     {
       "timestamp": "2026-12-06 16:25",
       "gmp": 4.0
+    },
+    {
+      "timestamp": "2026-12-07 16:02",
+      "gmp": 4.5
+    }
+  ],
+  "Incred Holdings": [
+    {
+      "timestamp": "2026-12-07 16:02",
+      "gmp": 2.5
     }
   ]
 }
