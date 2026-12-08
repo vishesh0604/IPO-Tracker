@@ -3963,6 +3963,10 @@
     {
       "timestamp": "2026-12-08 05:33",
       "gmp": 10.0
+    },
+    {
+      "timestamp": "2026-12-08 16:47",
+      "gmp": 11.0
     }
   ],
   "Swara Baby Products": [
@@ -3993,6 +3997,10 @@
     {
       "timestamp": "2026-12-05 19:17",
       "gmp": 1.0
+    },
+    {
+      "timestamp": "2026-12-08 16:47",
+      "gmp": 0.85
     }
   ],
   "Encube Ethicals": [
@@ -4039,6 +4047,10 @@
     {
       "timestamp": "2026-12-08 05:33",
       "gmp": 239.0
+    },
+    {
+      "timestamp": "2026-12-08 16:47",
+      "gmp": 234.0
     }
   ],
   "Vishwas Refoils Consumer": [
@@ -4079,6 +4091,10 @@
     {
       "timestamp": "2026-12-08 05:33",
       "gmp": 7.0
+    },
+    {
+      "timestamp": "2026-12-08 16:47",
+      "gmp": 2.0
     }
   ],
   "Travelstack Tech": [
@@ -4123,6 +4139,10 @@
     {
       "timestamp": "2026-12-08 05:33",
       "gmp": 14.0
+    },
+    {
+      "timestamp": "2026-12-08 16:47",
+      "gmp": 6.0
     }
   ],
   "Gujarat Victory Forgings": [
@@ -4137,6 +4157,10 @@
     {
       "timestamp": "2026-12-08 05:33",
       "gmp": 8.0
+    },
+    {
+      "timestamp": "2026-12-08 16:47",
+      "gmp": 6.0
     }
   ],
   "Shreyas Fabtech": [
@@ -4167,6 +4191,10 @@
     {
       "timestamp": "2026-12-07 16:02",
       "gmp": 28.5
+    },
+    {
+      "timestamp": "2026-12-08 16:47",
+      "gmp": 25.0
     }
   ],
   "Milestone Gears": [
@@ -4187,12 +4215,34 @@
     {
       "timestamp": "2026-12-07 16:02",
       "gmp": 2.5
+    },
+    {
+      "timestamp": "2026-12-08 16:47",
+      "gmp": 2.0
     }
   ],
   "Social Worth Technologies (Fibe)": [
     {
       "timestamp": "2026-12-08 05:33",
       "gmp": 8.0
+    }
+  ],
+  "Cloud Interiors": [
+    {
+      "timestamp": "2026-12-08 16:47",
+      "gmp": 3.0
+    }
+  ],
+  "Veritas Finance": [
+    {
+      "timestamp": "2026-12-08 16:47",
+      "gmp": 5.0
+    }
+  ],
+  "Lalbaba Engineering": [
+    {
+      "timestamp": "2026-12-08 16:47",
+      "gmp": 33.0
     }
   ]
 }
