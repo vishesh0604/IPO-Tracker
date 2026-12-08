@@ -4095,6 +4095,10 @@
     {
       "timestamp": "2026-12-08 16:47",
       "gmp": 2.0
+    },
+    {
+      "timestamp": "2026-12-09 04:08",
+      "gmp": 4.0
     }
   ],
   "Travelstack Tech": [
@@ -4143,6 +4147,10 @@
     {
       "timestamp": "2026-12-08 16:47",
       "gmp": 6.0
+    },
+    {
+      "timestamp": "2026-12-09 04:08",
+      "gmp": 5.0
     }
   ],
   "Gujarat Victory Forgings": [
@@ -4161,6 +4169,10 @@
     {
       "timestamp": "2026-12-08 16:47",
       "gmp": 6.0
+    },
+    {
+      "timestamp": "2026-12-09 04:08",
+      "gmp": 5.5
     }
   ],
   "Shreyas Fabtech": [
@@ -4181,6 +4193,10 @@
     {
       "timestamp": "2026-12-08 05:33",
       "gmp": 15.0
+    },
+    {
+      "timestamp": "2026-12-09 04:08",
+      "gmp": 14.0
     }
   ],
   "Mehta Hitech Industries": [
@@ -4195,6 +4211,10 @@
     {
       "timestamp": "2026-12-08 16:47",
       "gmp": 25.0
+    },
+    {
+      "timestamp": "2026-12-09 04:08",
+      "gmp": 23.0
     }
   ],
   "Milestone Gears": [
@@ -4225,12 +4245,20 @@
     {
       "timestamp": "2026-12-08 05:33",
       "gmp": 8.0
+    },
+    {
+      "timestamp": "2026-12-09 04:08",
+      "gmp": 7.0
     }
   ],
   "Cloud Interiors": [
     {
       "timestamp": "2026-12-08 16:47",
       "gmp": 3.0
+    },
+    {
+      "timestamp": "2026-12-09 04:08",
+      "gmp": 5.0
     }
   ],
   "Veritas Finance": [
@@ -4243,6 +4271,10 @@
     {
       "timestamp": "2026-12-08 16:47",
       "gmp": 33.0
+    },
+    {
+      "timestamp": "2026-12-09 04:08",
+      "gmp": 50.5
     }
   ]
 }
