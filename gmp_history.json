@@ -4099,6 +4099,10 @@
     {
       "timestamp": "2026-12-09 04:08",
       "gmp": 4.0
+    },
+    {
+      "timestamp": "2026-12-10 04:15",
+      "gmp": 3.75
     }
   ],
   "Travelstack Tech": [
@@ -4177,6 +4181,10 @@
     {
       "timestamp": "2026-12-09 12:40",
       "gmp": 1.0
+    },
+    {
+      "timestamp": "2026-12-10 04:15",
+      "gmp": 0.5
     }
   ],
   "Shreyas Fabtech": [
@@ -4227,6 +4235,10 @@
     {
       "timestamp": "2026-12-09 12:40",
       "gmp": 24.5
+    },
+    {
+      "timestamp": "2026-12-10 04:15",
+      "gmp": 24.0
     }
   ],
   "Milestone Gears": [
@@ -4295,6 +4307,22 @@
     {
       "timestamp": "2026-12-09 12:40",
       "gmp": 64.0
+    },
+    {
+      "timestamp": "2026-12-10 04:15",
+      "gmp": 65.0
+    }
+  ],
+  "Aditya Creative": [
+    {
+      "timestamp": "2026-12-10 04:15",
+      "gmp": 2.0
+    }
+  ],
+  "Sobo Films Holding": [
+    {
+      "timestamp": "2026-12-10 04:15",
+      "gmp": 7.0
     }
   ]
 }
