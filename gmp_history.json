@@ -4247,6 +4247,10 @@
     {
       "timestamp": "2026-12-10 16:20",
       "gmp": 22.0
+    },
+    {
+      "timestamp": "2026-12-11 09:25",
+      "gmp": 21.0
     }
   ],
   "Milestone Gears": [
@@ -4275,6 +4279,10 @@
     {
       "timestamp": "2026-12-08 16:47",
       "gmp": 2.0
+    },
+    {
+      "timestamp": "2026-12-11 09:25",
+      "gmp": 1.25
     }
   ],
   "Social Worth Technologies (Fibe)": [
@@ -4289,6 +4297,10 @@
     {
       "timestamp": "2026-12-10 16:20",
       "gmp": 3.0
+    },
+    {
+      "timestamp": "2026-12-11 09:25",
+      "gmp": 2.0
     }
   ],
   "Cloud Interiors": [
@@ -4331,6 +4343,10 @@
     {
       "timestamp": "2026-12-10 16:20",
       "gmp": 72.0
+    },
+    {
+      "timestamp": "2026-12-11 09:25",
+      "gmp": 83.0
     }
   ],
   "Aditya Creative": [
@@ -4347,12 +4363,26 @@
     {
       "timestamp": "2026-12-10 16:20",
       "gmp": 12.0
+    },
+    {
+      "timestamp": "2026-12-11 09:25",
+      "gmp": 11.0
     }
   ],
   "Atomberg Technologies": [
     {
       "timestamp": "2026-12-10 16:20",
       "gmp": 35.0
+    },
+    {
+      "timestamp": "2026-12-11 09:25",
+      "gmp": 40.0
+    }
+  ],
+  "Govindah Nutrition": [
+    {
+      "timestamp": "2026-12-11 09:25",
+      "gmp": 10.0
     }
   ]
 }
