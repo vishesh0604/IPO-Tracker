@@ -4299,6 +4299,10 @@
     {
       "timestamp": "2026-12-12 17:01",
       "gmp": 0.75
+    },
+    {
+      "timestamp": "2026-12-14 00:00",
+      "gmp": 0.5
     }
   ],
   "Social Worth Technologies (Fibe)": [
@@ -4325,6 +4329,10 @@
     {
       "timestamp": "2026-12-13 08:49",
       "gmp": 4.5
+    },
+    {
+      "timestamp": "2026-12-14 00:00",
+      "gmp": 6.0
     }
   ],
   "Cloud Interiors": [
@@ -4379,6 +4387,10 @@
     {
       "timestamp": "2026-12-12 17:01",
       "gmp": 83.0
+    },
+    {
+      "timestamp": "2026-12-14 00:00",
+      "gmp": 82.0
     }
   ],
   "Aditya Creative": [
@@ -4429,6 +4441,10 @@
     {
       "timestamp": "2026-12-13 08:49",
       "gmp": 60.0
+    },
+    {
+      "timestamp": "2026-12-14 00:00",
+      "gmp": 65.0
     }
   ],
   "Govindah Nutrition": [
@@ -4439,6 +4455,10 @@
     {
       "timestamp": "2026-12-12 02:58",
       "gmp": 20.0
+    },
+    {
+      "timestamp": "2026-12-14 00:00",
+      "gmp": 30.0
     }
   ]
 }
