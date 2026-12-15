@@ -4341,6 +4341,10 @@
     {
       "timestamp": "2026-12-14 13:47",
       "gmp": 3.25
+    },
+    {
+      "timestamp": "2026-12-15 11:11",
+      "gmp": 2.25
     }
   ],
   "Cloud Interiors": [
@@ -4399,6 +4403,10 @@
     {
       "timestamp": "2026-12-14 00:00",
       "gmp": 82.0
+    },
+    {
+      "timestamp": "2026-12-15 11:11",
+      "gmp": 97.0
     }
   ],
   "Aditya Creative": [
@@ -4457,6 +4465,10 @@
     {
       "timestamp": "2026-12-14 13:47",
       "gmp": 60.0
+    },
+    {
+      "timestamp": "2026-12-15 11:11",
+      "gmp": 52.0
     }
   ],
   "Govindah Nutrition": [
@@ -4475,18 +4487,48 @@
     {
       "timestamp": "2026-12-14 13:47",
       "gmp": 34.0
+    },
+    {
+      "timestamp": "2026-12-15 11:11",
+      "gmp": 25.0
     }
   ],
   "Svatantra Microfin": [
     {
       "timestamp": "2026-12-14 13:47",
       "gmp": 9.0
+    },
+    {
+      "timestamp": "2026-12-15 11:11",
+      "gmp": 5.0
     }
   ],
   "Sillverton Industries": [
     {
       "timestamp": "2026-12-14 13:47",
       "gmp": 7.0
+    },
+    {
+      "timestamp": "2026-12-15 11:11",
+      "gmp": 9.0
+    }
+  ],
+  "Dasra Healthcare": [
+    {
+      "timestamp": "2026-12-15 11:11",
+      "gmp": 25.0
+    }
+  ],
+  "Appl Containers": [
+    {
+      "timestamp": "2026-12-15 11:11",
+      "gmp": 24.0
+    }
+  ],
+  "Carlsberg India": [
+    {
+      "timestamp": "2026-12-15 11:11",
+      "gmp": 98.0
     }
   ]
 }
