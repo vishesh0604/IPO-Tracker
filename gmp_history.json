@@ -4349,6 +4349,10 @@
     {
       "timestamp": "2026-12-16 07:04",
       "gmp": 1.5
+    },
+    {
+      "timestamp": "2026-12-16 18:23",
+      "gmp": 2.0
     }
   ],
   "Cloud Interiors": [
@@ -4415,6 +4419,10 @@
     {
       "timestamp": "2026-12-16 07:04",
       "gmp": 102.0
+    },
+    {
+      "timestamp": "2026-12-16 18:23",
+      "gmp": 108.0
     }
   ],
   "Aditya Creative": [
@@ -4481,6 +4489,10 @@
     {
       "timestamp": "2026-12-16 07:04",
       "gmp": 57.0
+    },
+    {
+      "timestamp": "2026-12-16 18:23",
+      "gmp": 47.0
     }
   ],
   "Govindah Nutrition": [
@@ -4521,6 +4533,10 @@
     {
       "timestamp": "2026-12-16 07:04",
       "gmp": 2.0
+    },
+    {
+      "timestamp": "2026-12-16 18:23",
+      "gmp": 1.0
     }
   ],
   "Sillverton Industries": [
@@ -4535,6 +4551,10 @@
     {
       "timestamp": "2026-12-16 07:04",
       "gmp": 10.0
+    },
+    {
+      "timestamp": "2026-12-16 18:23",
+      "gmp": 6.0
     }
   ],
   "Dasra Healthcare": [
@@ -4547,6 +4567,10 @@
     {
       "timestamp": "2026-12-15 11:11",
       "gmp": 24.0
+    },
+    {
+      "timestamp": "2026-12-16 18:23",
+      "gmp": 26.0
     }
   ],
   "Carlsberg India": [
@@ -4557,12 +4581,28 @@
     {
       "timestamp": "2026-12-16 07:04",
       "gmp": 101.0
+    },
+    {
+      "timestamp": "2026-12-16 18:23",
+      "gmp": 90.0
     }
   ],
   "Meta Tech Ventures": [
     {
       "timestamp": "2026-12-16 07:04",
       "gmp": 8.0
+    }
+  ],
+  "Ujin Pharma": [
+    {
+      "timestamp": "2026-12-16 18:23",
+      "gmp": 5.0
+    }
+  ],
+  "Anjali Labtech": [
+    {
+      "timestamp": "2026-12-16 18:23",
+      "gmp": 303.0
     }
   ]
 }
