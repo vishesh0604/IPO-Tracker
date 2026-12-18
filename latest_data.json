@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18 23:54",
+  "fetched_at": "2026-12-19 03:57",
   "data": {
     "open": [
       {
@@ -173,6 +173,48 @@
     ],
     "recent_closed": [
       {
+        "company": "Svatantra Microfin",
+        "type": "Mainboard",
+        "open_date": "16 Dec 2026",
+        "close_date": "18 Dec 2026",
+        "allotment_date": "21 Dec 2026",
+        "issue_price": "₹110.00",
+        "subscription": "2.24x",
+        "action": "--",
+        "groww_status": "Closed",
+        "status_source": "closed",
+        "groww_url": "https://groww.in/ipo/svatantra-microfin-ipo",
+        "gmp": "—",
+        "gmp_percentage": "—",
+        "gmp_last_updated": "—",
+        "estimated_listing": "—",
+        "gmp_source": "—",
+        "investorgain_name": "Svatantra Microfin",
+        "investorgain_url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
+        "investorgain_confidence": 100.0
+      },
+      {
+        "company": "Sillverton Industries",
+        "type": "Mainboard",
+        "open_date": "16 Dec 2026",
+        "close_date": "18 Dec 2026",
+        "allotment_date": "21 Dec 2026",
+        "issue_price": "₹72.00",
+        "subscription": "7.30x",
+        "action": "--",
+        "groww_status": "Closed",
+        "status_source": "closed",
+        "groww_url": "https://groww.in/ipo/sillverton-industries-ipo",
+        "gmp": "—",
+        "gmp_percentage": "—",
+        "gmp_last_updated": "—",
+        "estimated_listing": "—",
+        "gmp_source": "—",
+        "investorgain_name": "Sillverton Industries",
+        "investorgain_url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/",
+        "investorgain_confidence": 100.0
+      },
+      {
         "company": "Dasra Healthcare",
         "type": "SME",
         "open_date": "15 Dec 2026",
@@ -234,48 +276,6 @@
         "investorgain_name": "Paptech Corp",
         "investorgain_url": "https://www.investorgain.com/gmp/paptech-corp-ipo/2404/",
         "investorgain_confidence": 100.0
-      },
-      {
-        "company": "Alps Digital Device",
-        "type": "SME",
-        "open_date": "15 Dec 2026",
-        "close_date": "17 Dec 2026",
-        "allotment_date": "18 Dec 2026",
-        "issue_price": "₹118.00",
-        "subscription": "20.04x",
-        "action": "--",
-        "groww_status": "Closed",
-        "status_source": "closed",
-        "groww_url": "https://groww.in/ipo/alps-digital-devices-ipo",
-        "gmp": "—",
-        "gmp_percentage": "—",
-        "gmp_last_updated": "—",
-        "estimated_listing": "—",
-        "gmp_source": "—",
-        "investorgain_name": "Alps Digital Devices",
-        "investorgain_url": "https://www.investorgain.com/gmp/alps-digital-devices-ipo/2514/",
-        "investorgain_confidence": 97.4
-      },
-      {
-        "company": "Oravel Stays (OYO)",
-        "type": "Mainboard",
-        "open_date": "11 Dec 2026",
-        "close_date": "15 Dec 2026",
-        "allotment_date": "16 Dec 2026",
-        "issue_price": "₹13.00",
-        "subscription": "1.73x",
-        "action": "+3.85%",
-        "groww_status": "Closed",
-        "status_source": "closed",
-        "groww_url": "https://groww.in/ipo/oyo-ipo",
-        "gmp": "—",
-        "gmp_percentage": "—",
-        "gmp_last_updated": "—",
-        "estimated_listing": "—",
-        "gmp_source": "—",
-        "investorgain_name": "Not found",
-        "investorgain_url": null,
-        "investorgain_confidence": 0
       }
     ]
   }
