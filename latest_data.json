@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19 07:12",
+  "fetched_at": "2026-12-19 12:29",
   "data": {
     "open": [
       {
@@ -168,6 +168,27 @@
         "gmp_source": "—",
         "investorgain_name": "Apar Advertisers",
         "investorgain_url": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/",
+        "investorgain_confidence": 100.0
+      },
+      {
+        "company": "Ecofuel Systems India",
+        "type": "SME",
+        "open_date": "21 Dec 2026",
+        "close_date": "23 Dec 2026",
+        "allotment_date": "24 Dec 2026",
+        "issue_price": "₹102 - ₹108",
+        "subscription": "--",
+        "action": "Pre-apply",
+        "groww_status": "Pre-apply",
+        "status_source": "current",
+        "groww_url": "https://groww.in/ipo/ecofuel-systems-india-ipo",
+        "gmp": "—",
+        "gmp_percentage": "—",
+        "gmp_last_updated": "—",
+        "estimated_listing": "—",
+        "gmp_source": "—",
+        "investorgain_name": "Ecofuel Systems India",
+        "investorgain_url": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/",
         "investorgain_confidence": 100.0
       }
     ],
