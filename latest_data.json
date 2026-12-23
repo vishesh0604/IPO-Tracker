@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 05:28",
+  "fetched_at": "2026-12-23 12:04",
   "data": {
     "open": [
       {
@@ -9,7 +9,7 @@
         "close_date": "23 Dec 2026",
         "allotment_date": "24 Dec 2026",
         "issue_price": "₹102 - ₹108",
-        "subscription": "0.41x",
+        "subscription": "1.48x",
         "action": "Apply",
         "groww_status": "Open",
         "status_source": "current",
@@ -30,7 +30,7 @@
         "close_date": "23 Dec 2026",
         "allotment_date": "24 Dec 2026",
         "issue_price": "₹68 - ₹72",
-        "subscription": "0.08x",
+        "subscription": "0.23x",
         "action": "Apply",
         "groww_status": "Open",
         "status_source": "current",
@@ -51,7 +51,7 @@
         "close_date": "24 Dec 2026",
         "allotment_date": "28 Dec 2026",
         "issue_price": "₹134 - ₹142",
-        "subscription": "0.76x",
+        "subscription": "1.10x",
         "action": "Apply",
         "groww_status": "Open",
         "status_source": "current",
@@ -72,7 +72,7 @@
         "close_date": "24 Dec 2026",
         "allotment_date": "28 Dec 2026",
         "issue_price": "₹129 - ₹136",
-        "subscription": "0.53x",
+        "subscription": "0.67x",
         "action": "Apply",
         "groww_status": "Open",
         "status_source": "current",
@@ -93,7 +93,7 @@
         "close_date": "24 Dec 2026",
         "allotment_date": "28 Dec 2026",
         "issue_price": "₹93 - ₹98",
-        "subscription": "0.10x",
+        "subscription": "0.16x",
         "action": "Apply",
         "groww_status": "Open",
         "status_source": "current",
