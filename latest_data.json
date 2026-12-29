@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29 04:30",
+  "fetched_at": "2026-12-29 10:28",
   "data": {
     "open": [
       {
@@ -9,7 +9,7 @@
         "close_date": "30 Dec 2026",
         "allotment_date": "31 Dec 2026",
         "issue_price": "₹252 - ₹265",
-        "subscription": "1.63x",
+        "subscription": "1.76x",
         "action": "Apply",
         "groww_status": "Open",
         "status_source": "current",
@@ -20,7 +20,7 @@
         "estimated_listing": "—",
         "gmp_source": "—",
         "investorgain_name": "Transline Technologies",
-        "investorgain_url": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/",
+        "investorgain_url": "https://www.investorgain.com/ipo/transline-technologies-ipo/1863/",
         "investorgain_confidence": 100.0
       },
       {
@@ -30,7 +30,7 @@
         "close_date": "30 Dec 2026",
         "allotment_date": "31 Dec 2026",
         "issue_price": "₹100 - ₹106",
-        "subscription": "0.42x",
+        "subscription": "0.51x",
         "action": "Apply",
         "groww_status": "Open",
         "status_source": "current",
@@ -41,7 +41,7 @@
         "estimated_listing": "—",
         "gmp_source": "—",
         "investorgain_name": "Oswal Cables",
-        "investorgain_url": "https://www.investorgain.com/gmp/oswal-cables-ipo/1942/",
+        "investorgain_url": "https://www.investorgain.com/ipo/oswal-cables-ipo/1942/",
         "investorgain_confidence": 100.0
       },
       {
@@ -51,7 +51,7 @@
         "close_date": "30 Dec 2026",
         "allotment_date": "31 Dec 2026",
         "issue_price": "₹52 - ₹57",
-        "subscription": "2.82x",
+        "subscription": "3.10x",
         "action": "Apply",
         "groww_status": "Open",
         "status_source": "current",
@@ -62,7 +62,7 @@
         "estimated_listing": "—",
         "gmp_source": "—",
         "investorgain_name": "Shriram Food Industry",
-        "investorgain_url": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/",
+        "investorgain_url": "https://www.investorgain.com/ipo/shriram-food-industry-ipo/1893/",
         "investorgain_confidence": 100.0
       },
       {
@@ -72,7 +72,7 @@
         "close_date": "30 Dec 2026",
         "allotment_date": "31 Dec 2026",
         "issue_price": "₹77 - ₹81",
-        "subscription": "34.46x",
+        "subscription": "46.68x",
         "action": "Apply",
         "groww_status": "Open",
         "status_source": "current",
@@ -83,7 +83,7 @@
         "estimated_listing": "—",
         "gmp_source": "—",
         "investorgain_name": "Conceptia Technologies",
-        "investorgain_url": "https://www.investorgain.com/gmp/conceptia-technologies-ipo/2488/",
+        "investorgain_url": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/",
         "investorgain_confidence": 100.0
       }
     ],
@@ -106,7 +106,7 @@
         "estimated_listing": "—",
         "gmp_source": "—",
         "investorgain_name": "Supreet Chemicals",
-        "investorgain_url": "https://www.investorgain.com/gmp/supreet-chemicals-ipo/1882/",
+        "investorgain_url": "https://www.investorgain.com/ipo/supreet-chemicals-ipo/1882/",
         "investorgain_confidence": 100.0
       },
       {
@@ -127,7 +127,7 @@
         "estimated_listing": "—",
         "gmp_source": "—",
         "investorgain_name": "Krishna Buildspace",
-        "investorgain_url": "https://www.investorgain.com/gmp/krishna-buildspace-ipo/2091/",
+        "investorgain_url": "https://www.investorgain.com/ipo/krishna-buildspace-ipo/2091/",
         "investorgain_confidence": 100.0
       },
       {
@@ -148,7 +148,7 @@
         "estimated_listing": "—",
         "gmp_source": "—",
         "investorgain_name": "Sagar Defence Engineering",
-        "investorgain_url": "https://www.investorgain.com/gmp/sagar-defence-engineering-ipo/2387/",
+        "investorgain_url": "https://www.investorgain.com/ipo/sagar-defence-engineering-ipo/2387/",
         "investorgain_confidence": 100.0
       },
       {
@@ -169,7 +169,7 @@
         "estimated_listing": "—",
         "gmp_source": "—",
         "investorgain_name": "Maharaja Polyfab",
-        "investorgain_url": "https://www.investorgain.com/gmp/maharaja-polyfab-ipo/2417/",
+        "investorgain_url": "https://www.investorgain.com/ipo/maharaja-polyfab-ipo/2417/",
         "investorgain_confidence": 100.0
       },
       {
@@ -180,7 +180,7 @@
         "allotment_date": "24 Dec 2026",
         "issue_price": "₹108.00",
         "subscription": "3.71x",
-        "action": "--",
+        "action": "-16.67%",
         "groww_status": "Closed",
         "status_source": "closed",
         "groww_url": "https://groww.in/ipo/ecofuel-systems-india-ipo",
@@ -190,7 +190,7 @@
         "estimated_listing": "—",
         "gmp_source": "—",
         "investorgain_name": "Ecofuel Systems India",
-        "investorgain_url": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/",
+        "investorgain_url": "https://www.investorgain.com/ipo/ecofuel-systems-india-ipo/1634/",
         "investorgain_confidence": 100.0
       }
     ]
