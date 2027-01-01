@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01 03:03",
+  "fetched_at": "2027-01-01 07:40",
   "data": {
     "open": [],
     "recent_closed": [
@@ -46,27 +46,6 @@
         "investorgain_confidence": 100.0
       },
       {
-        "company": "Conceptia Technologies",
-        "type": "SME",
-        "open_date": "28 Dec 2026",
-        "close_date": "30 Dec 2026",
-        "allotment_date": "31 Dec 2026",
-        "issue_price": "₹81.00",
-        "subscription": "907.47x",
-        "action": "--",
-        "groww_status": "Closed",
-        "status_source": "closed",
-        "groww_url": "https://groww.in/ipo/conceptia-technologies-ipo",
-        "gmp": "—",
-        "gmp_percentage": "—",
-        "gmp_last_updated": "—",
-        "estimated_listing": "—",
-        "gmp_source": "—",
-        "investorgain_name": "Conceptia Technologies",
-        "investorgain_url": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/",
-        "investorgain_confidence": 100.0
-      },
-      {
         "company": "Shriram Food Industry",
         "type": "Mainboard",
         "open_date": "28 Dec 2026",
@@ -85,6 +64,27 @@
         "gmp_source": "—",
         "investorgain_name": "Shriram Food Industry",
         "investorgain_url": "https://www.investorgain.com/ipo/shriram-food-industry-ipo/1893/",
+        "investorgain_confidence": 100.0
+      },
+      {
+        "company": "Conceptia Technologies",
+        "type": "SME",
+        "open_date": "28 Dec 2026",
+        "close_date": "30 Dec 2026",
+        "allotment_date": "31 Dec 2026",
+        "issue_price": "₹81.00",
+        "subscription": "907.47x",
+        "action": "--",
+        "groww_status": "Closed",
+        "status_source": "closed",
+        "groww_url": "https://groww.in/ipo/conceptia-technologies-ipo",
+        "gmp": "—",
+        "gmp_percentage": "—",
+        "gmp_last_updated": "—",
+        "estimated_listing": "—",
+        "gmp_source": "—",
+        "investorgain_name": "Conceptia Technologies",
+        "investorgain_url": "https://www.investorgain.com/ipo/conceptia-technologies-ipo/2488/",
         "investorgain_confidence": 100.0
       },
       {
